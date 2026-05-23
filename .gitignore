@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+churn.db
+Untitled.ipynb
+cleaned_dataset_preview.csv
+smote_dataset_preview.csv
+cleaned_telco_dataset.xlsx
